@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/work-life-monitoring-balance/static/css/main.304b862a.css",
+    "main.js": "/work-life-monitoring-balance/static/js/main.a62264bc.js",
+    "static/js/453.20359781.chunk.js": "/work-life-monitoring-balance/static/js/453.20359781.chunk.js",
+    "index.html": "/work-life-monitoring-balance/index.html",
+    "main.304b862a.css.map": "/work-life-monitoring-balance/static/css/main.304b862a.css.map",
+    "main.a62264bc.js.map": "/work-life-monitoring-balance/static/js/main.a62264bc.js.map",
+    "453.20359781.chunk.js.map": "/work-life-monitoring-balance/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.304b862a.css",
+    "static/js/main.a62264bc.js"
+  ]
+}
